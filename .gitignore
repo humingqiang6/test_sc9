@@ -1,4 +1,31 @@
 ```
-# GraphQL schema files (if generated)
-*.graphql
+# Compiled and build artifacts
+*.mex*
+*.o
+*.obj
+*.out
+*.bin
+*.exe
+*.dll
+*.so
+*.a
+
+# Dependencies
+*.m~
+*.mat
+*.fig
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+
+# MATLAB specific
+*.fig
+*.mat
+*.m~
 ```
