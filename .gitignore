@@ -1,30 +1,8 @@
 ```
-# Compiled and build artifacts
-*.o
-*.obj
-*.out
-
-# Dependencies
-lib/
-deps/
-.crystal/
-.sass-cache/
-
-# Logs and temp files
-*.log
+# Temporary files
 *.tmp
-*.swp
+tmp.*.xml
 
-# Editors
-.vscode/
-.idea/
-
-# System files
-.DS_Store
-Thumbs.db
-
-# Environment
-.env
-.env.local
-*.env.*
+# XML files (if they are generated/temporary)
+*.xml
 ```
