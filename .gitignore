@@ -1,44 +1,21 @@
-```fsharp
-# F# compiled files
-*.dll
-*.exe
-*.pdb
-*.optdata
-*.sln.cache
-*.userprefs
-
-# Build output
-bin/
-obj/
-out/
+```
+# Compiled and build artifacts
+*.js
 
 # Dependencies
-packages/
-.nuget/
-.paket/
+node_modules/
 
-# Logs
+# Logs and temp files
 *.log
+*.tmp
+*.swp
 
 # Environment
 .env
 .env.local
 *.env.*
 
-# Editor/IDE
-.vs/
+# Editors
 .vscode/
 .idea/
-*.swp
-*.swo
-
-# OS generated files
-.DS_Store
-Thumbs.db
-desktop.ini
-
-# Coverage
-coverage/
-htmlcov/
-*.coverage
 ```
