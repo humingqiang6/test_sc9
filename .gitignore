@@ -1,16 +1,3 @@
-```
-# Compiled and build artifacts
-*.pl~
+(redis_set_key_928374.py is a source file, and there are no build artifacts, dependencies, or temporary files in the changes)
 
-# Logs and temp files
-*.tmp
-*.log
-
-# Editors
-.vscode/
-.idea/
-
-# System files
-.DS_Store
-Thumbs.db
-```
+(empty — output nothing)
