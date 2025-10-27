@@ -1,0 +1,9 @@
+URL: https://httpbin.org/html
+Title: Error: HTTPSConnectionPool(host='httpbin.org', port=443): Read timed out. (read timeout=10)
+--------------------------------------------------
+URL: https://example.com
+Title: Example Domain
+--------------------------------------------------
+URL: https://httpbin.org/json
+Title: No title found
+--------------------------------------------------
