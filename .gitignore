@@ -1,16 +1,26 @@
 ```
 # Compiled and build artifacts
-*.pl~
-
+*.class
+*.jar
+*.war
+*.ear
+*.scala
+# Dependencies
+target/
+lib/
+project/target/
 # Logs and temp files
-*.tmp
 *.log
-
+*.tmp
+*.swp
+# Environment
+.env
+.env.local
+.env.*
 # Editors
 .vscode/
 .idea/
-
-# System files
-.DS_Store
-Thumbs.db
+*.iml
+*.ipr
+*.iws
 ```
