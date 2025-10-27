@@ -1,1 +1,27 @@
-Nothing to output - the added file 'pymongo_insert_g5g4yj8y.py' is a source code file and should not be ignored.
+```
+# Compiled and build artifacts
+*.nimble
+*.nims
+*.so
+*.dll
+*.exe
+*.out
+
+# Dependencies
+.nimble/
+nimcache/
+
+# Logs and temp files
+*.log
+*.tmp
+
+# Editors
+.vscode/
+.idea/
+*.swp
+
+# Environment
+.env
+.env.local
+*.env.*
+```
