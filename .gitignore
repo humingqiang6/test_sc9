@@ -1,31 +1,17 @@
-```
+```gitignore
 # Compiled and build artifacts
-*.mex*
-*.o
-*.obj
-*.out
-*.bin
-*.exe
-*.dll
-*.so
-*.a
-
+*.tsbuildinfo
+*.js
+*.js.map
+dist/
+build/
 # Dependencies
-*.m~
-*.mat
-*.fig
-
+node_modules/
 # Logs and temp files
 *.log
 *.tmp
 *.swp
-
 # Editors
 .vscode/
 .idea/
-
-# MATLAB specific
-*.fig
-*.mat
-*.m~
 ```
