@@ -1,4 +1,1 @@
-```
-# XML files
-*.xml
-```
+Nothing should be ignored based on the provided file changes. The added file 'queue_manager.cr' is a source code file (.cr extension indicates Crystal language) and no build artifacts, dependencies, or temporary files are present in the changes.
