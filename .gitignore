@@ -1,18 +1,29 @@
 ```
-# Temporary files
+# Compiled and build artifacts
+*.fsproj
+*.exe
+*.dll
+*.so
+*.a
+*.obj
+*.out
+
+# Dependencies
+.paket/
+.packages/
+bin/
+obj/
+
+# Logs and temp files
+*.log
 *.tmp
 *.swp
-*.swo
 
-# Environment files
-.env
-.env.local
-*.env.*
+# Editors
+.vscode/
+.idea/
 
-# Logs
-*.log
-
-# Backup files
-*~
-.#*
+# OS generated files
+.DS_Store
+Thumbs.db
 ```
