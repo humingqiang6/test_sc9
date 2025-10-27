@@ -1,18 +1,23 @@
-```
-# Compiled and build artifacts
-*.fsproj
-*.exe
-*.dll
-*.so
-*.a
+```yaml
+# Kubernetes manifests
+*.yaml
+*.yml
+
+# If this is a Kubernetes project, you might want to ignore:
+# Compiled/build artifacts (if any)
+*.pyc
+__pycache__/
+*.o
 *.obj
 *.out
 
 # Dependencies
-.paket/
-.packages/
-bin/
-obj/
+node_modules/
+venv/
+.venv/
+.env
+.env.local
+*.env.*
 
 # Logs and temp files
 *.log
@@ -22,8 +27,20 @@ obj/
 # Editors
 .vscode/
 .idea/
+*.swp
+*.swo
 
-# OS generated files
+# System files
 .DS_Store
 Thumbs.db
+
+# Coverage reports
+coverage/
+htmlcov/
+.coverage
+
+# Distribution artifacts
+dist/
+build/
+target/
 ```
