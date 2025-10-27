@@ -1,18 +1,1 @@
-```
-# Temporary files
-*.tmp
-*.swp
-*.swo
-
-# Environment files
-.env
-.env.local
-*.env.*
-
-# Logs
-*.log
-
-# Backup files
-*~
-.#*
-```
+Nothing to output - the added file 'form_handler_789456123.php' is a source code file and should not be ignored.
