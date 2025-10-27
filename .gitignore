@@ -1,8 +1,14 @@
 ```
-# Database files
-*.db
+# Compiled and build artifacts
+*.o
+*.obj
+*.out
+*.exe
+*.dll
+*.so
+*.a
 
-# Python
+# Dependencies
 __pycache__/
 *.pyc
 *.pyo
@@ -11,36 +17,37 @@ __pycache__/
 env/
 venv/
 .venv/
-.ENV
-.python-version
-pip-log.txt
-pip-delete-this-directory.txt
+.env
+.env.local
+.env.*
 
-# Logs
-*.log
-
-# Temporary files
-*.tmp
-*.temp
-*~
-
-# OS generated files
-.DS_Store
-.DS_Store?
-._*
-.Spotlight-V100
-.Trashes
-ehthumbs.db
-Thumbs.db
-
-# IDE
+# Editors
 .vscode/
 .idea/
 *.swp
 *.swo
+*.tmp
 
-# Environment
-.env
-.env.local
-.env.*
+# Logs
+*.log
+
+# Coverage
+.coverage
+coverage/
+htmlcov/
+
+# Distribution / packaging
+dist/
+build/
+*.tar.gz
+*.whl
+*.egg
+*.egg-info/
+
+# System files
+.DS_Store
+Thumbs.db
+
+# MyPy
+.mypy_cache/
 ```
