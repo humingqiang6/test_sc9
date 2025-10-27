@@ -13,23 +13,34 @@
 __pycache__/
 *.pyc
 *.pyo
-*.pyd
+.Python
+env/
+venv/
+.venv/
+.env
+.env.local
+.env.*
 
 # Logs and temp files
 *.log
 *.tmp
 *.swp
+*.swo
 
 # Editors
 .vscode/
 .idea/
+*.swp
+*.swo
 
-# System files
+# Build directories
+build/
+dist/
+target/
+out/
+bin/
+
+# OS generated files
 .DS_Store
 Thumbs.db
-
-# Environment
-.env
-.env.local
-*.env.*
 ```
