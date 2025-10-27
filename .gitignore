@@ -1,4 +1,4 @@
 ```
-# Compiled and build artifacts
-*.r
+# GraphQL schema files (if generated)
+*.graphql
 ```
