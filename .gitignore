@@ -1,18 +1,7 @@
 ```
-# Temporary files
-*.tmp
-*.swp
-*.swo
-
-# Environment files
-.env
-.env.local
-*.env.*
-
-# Logs
-*.log
-
-# Backup files
-*~
-.#*
+# R-specific ignores
+*.RData
+*.Rhistory
+.Rproj.user/
+.Rprofile
 ```
