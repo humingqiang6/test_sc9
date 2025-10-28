@@ -1,1 +1,7 @@
-(empty)
+```
+# XML files
+*.xml
+
+# Temp files
+*.tmp
+```
