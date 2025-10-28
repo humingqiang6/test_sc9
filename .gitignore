@@ -1,31 +1,4 @@
 ```
-# Makefile build artifacts
-*.o
-*.obj
-*.out
-*.a
-*.so
-*.dll
-*.exe
-
-# Temp files
-*.tmp
-*.swp
-
-# Logs
-*.log
-
-# Build directories
-build/
-dist/
-target/
-
-# Dependencies
-node_modules/
-venv/
-.venv/
-__pycache__/
-.mypy_cache/
-.pytest_cache/
-.gradle/
+# XML files
+*.xml
 ```
