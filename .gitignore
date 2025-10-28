@@ -1,25 +1,53 @@
 ```
-# Compiled and build artifacts
-*.pyc
-__pycache__/
-*.o
-*.obj
-
 # Dependencies
-.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.py~
+
+# Virtual environments
 venv/
+.venv/
+env/
+.ENV/
 
-# Logs and temp files
-*.log
-*.tmp
-*.swp
+# Distribution / packaging
+dist/
+build/
+*.egg
+*.egg-info/
+pip-log.txt
+pip-delete-this-directory.txt
 
-# Environment
+# Environment files
 .env
 .env.local
-*.env.*
+.env.*
+.venv.bak
 
-# Editors
+# Logs
+*.log
+
+# Coverage reports
+.coverage
+.coverage.*
+.cache
+htmlcov/
+.coverage.xml
+.pytest_cache/
+
+# Editor files
 .vscode/
 .idea/
+*.swp
+*.swo
+*~
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Docker related
+*.Dockerfile
 ```
