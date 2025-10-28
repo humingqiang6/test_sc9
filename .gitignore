@@ -1,1 +1,3 @@
-Nothing needs to be added to .gitignore for this change list, as it only contains a source file (WelcomeMessage.jsx) without any build artifacts, dependencies, or temporary files.
+```
+*.ex
+```
