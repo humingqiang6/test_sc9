@@ -1,1 +1,1 @@
-Nothing should be ignored based on the provided file changes. The added file 'jpldmdmaaw.py' is a source code file and should not be added to .gitignore.
+Nothing needs to be added to .gitignore for this change list. The added file `get_processes.ps1` is a PowerShell script source file, which should be tracked in version control.
