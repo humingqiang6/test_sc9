@@ -1,0 +1,72 @@
+# Makefile for C++ project
+
+# Compiler
+CXX = g++
+
+# Compiler flags
+CXXFLAGS = -Wall -Wextra -std=c++17 -g
+
+# Source directory
+SRCDIR = src
+
+# Build directory
+BUILDDIR = build
+
+# Test directory
+TESTDIR = test
+
+# Source files
+SOURCES = $(wildcard $(SRCDIR)/*.cpp)
+
+# Object files
+OBJECTS = $(SOURCES:$(SRCDIR)/%.cpp=$(BUILDDIR)/%.o)
+
+# Executable name
+TARGET = main
+
+# Test executable name
+TEST_TARGET = test_runner
+
+# Default target
+all: build
+
+# Build target
+build: $(TARGET)
+
+# Create build directory and compile the main executable
+$(TARGET): $(OBJECTS)
+	@mkdir -p $(BUILDDIR)
+	$(CXX) $(OBJECTS) -o $(BUILDDIR)/$(TARGET)
+
+# Compile source files into object files
+$(BUILDDIR)/%.o: $(SRCDIR)/%.cpp
+	@mkdir -p $(BUILDDIR)
+	$(CXX) $(CXXFLAGS) -c $< -o $@
+
+# Test target
+test: build-tests run-tests
+
+# Build test files
+build-tests: $(OBJECTS)
+	@mkdir -p $(BUILDDIR)
+	# Assuming test files are in test directory
+	$(CXX) $(CXXFLAGS) -c $(TESTDIR)/*.cpp -o $(BUILDDIR)/test_runner.o
+	$(CXX) $(CXXFLAGS) $(OBJECTS) $(BUILDDIR)/test_runner.o -o $(BUILDDIR)/$(TEST_TARGET)
+
+# Run tests
+run-tests:
+	@echo "Running tests..."
+	@if [ -f "$(BUILDDIR)/$(TEST_TARGET)" ]; then \
+		./$(BUILDDIR)/$(TEST_TARGET); \
+	else \
+		echo "No test executable found. Run 'make build-tests' first."; \
+	fi
+
+# Clean target
+clean:
+	@echo "Cleaning build files..."
+	@rm -rf $(BUILDDIR)
+	@echo "Build files cleaned."
+
+# Phony targets
+.PHONY: all build test build-tests run-tests clean
