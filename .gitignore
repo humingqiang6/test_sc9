@@ -1,26 +1,23 @@
 ```
 # Compiled and build artifacts
+*.ex
 *.pyc
-__pycache__/
+*.class
 *.o
 *.obj
+*.out
 dist/
 build/
-*.class
-*.exe
-*.dll
-*.so
-*.a
-*.out
+target/
 
 # Dependencies
-.venv/
-venv/
 node_modules/
-target/
-.gradle/
+venv/
+.venv/
+__pycache__/
 .mypy_cache/
 .pytest_cache/
+.gradle/
 
 # Logs and temp files
 *.log
@@ -65,8 +62,4 @@ htmlcov/
 *.Z
 *.lz
 *.lzo
-*.tar.gz
-*.tar.bz2
-*.tar.xz
-*.tar.zst
 ```
