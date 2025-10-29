@@ -1,4 +1,25 @@
 ```
-# Protocol buffer files
-*.proto
+# Dart tooling
+.dart_tool/
+# Build outputs
+build/
+dist/
+# Environment
+.env
+.env.local
+*.env.*
+# Logs
+*.log
+# Temporary files
+*.tmp
+*.swp
+# Editor/IDE
+.vscode/
+.idea/
+*.iml
+*.ipr
+*.iws
+# OS generated files
+.DS_Store
+Thumbs.db
 ```
