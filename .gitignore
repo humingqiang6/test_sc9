@@ -1,38 +1,22 @@
 ```
 # Compiled and build artifacts
-*.swiftmodule
-*.swiftdoc
-*.sib
-*.sib~
-*.dSYM/
 *.o
-*.a
-*.dylib
-*.framework/
+*.obj
+*.out
 
 # Dependencies
-Pods/
-Carthage/
-DerivedData/
-build/
-.swift-version
+vendor/
 
 # Logs and temp files
 *.log
 *.tmp
-*.swp
+
+# Editors
+.vscode/
+.idea/
 
 # Environment
 .env
 .env.local
 .env.*
-
-# Editors
-.vscode/
-.idea/
-*.swp
-*.swo
-
-# macOS
-.DS_Store
 ```
