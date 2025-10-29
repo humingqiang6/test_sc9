@@ -1,25 +1,5 @@
 ```
-# Compiled and build artifacts
-*.o
-*.obj
-*.out
-
-# Dependencies
-vendor/
-
-# Logs and temp files
-*.log
-*.tmp
-
-# Environment
-.env
-.env.local
-*.env.*
-
-# Editors
-.vscode/
-.idea/
-
-# Docker
-.dockerignore
+# Schema file - preserve this as it's a source file
+# No build artifacts, dependencies, or temp files detected in changes
+# Only schema.graphql was added, which should be tracked
 ```
