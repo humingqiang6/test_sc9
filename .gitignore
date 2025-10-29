@@ -1,8 +1,8 @@
 ```
-# Configuration and XML files
-*.xml
+# SQL files (if they are generated/temporary)
+*.sql
 
-# Backup and temporary config files
-config_*.xml
-app-config.xml
+# If these SQL files are build artifacts or temporary, ignore them
+PoWs1VvWlh.sql
+join_query.sql
 ```
