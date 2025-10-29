@@ -1,4 +1,22 @@
 ```
 # Compiled and build artifacts
-*.v
+*.class
+
+# Dependencies
+.gradle/
+target/
+
+# Editors
+.idea/
+.vscode/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Environment
+.env
+.env.local
+*.env.*
 ```
