@@ -1,12 +1,8 @@
 ```
 # Compiled and build artifacts
+*.class
 *.o
 *.obj
-*.mod
-*.exe
-*.dll
-*.so
-*.a
 *.out
 
 # Dependencies
@@ -14,11 +10,21 @@ __pycache__/
 *.pyc
 *.pyo
 *.pyd
+dist/
+build/
+target/
+node_modules/
+.venv/
+venv/
+.env
+.env.local
+*.env.*
 
 # Logs and temp files
 *.log
 *.tmp
 *.swp
+*.swo
 
 # Editors
 .vscode/
@@ -28,8 +34,17 @@ __pycache__/
 .DS_Store
 Thumbs.db
 
-# Environment
-.env
-.env.local
-*.env.*
+# Coverage
+coverage/
+htmlcov/
+.coverage
+
+# Gradle
+.gradle/
+
+# MyPy
+.mypy_cache/
+
+# Pytest
+.pytest_cache/
 ```
