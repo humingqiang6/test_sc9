@@ -1,1 +1,32 @@
-(empty)
+```
+# Compiled and build artifacts
+*.plc
+*.plx
+*.o
+*.obj
+*.out
+
+# Dependencies
+cpan/
+lib/
+blib/
+pm_to_blib
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+*.swo
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Distribution files
+MANIFEST
+Makefile
+Makefile.old
+cover_db/
+```
