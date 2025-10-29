@@ -1,30 +1,39 @@
-```
-# Zig installation directory
-zig-*/
-
-# Build artifacts and temporary files
+```markdown
+# Compiled and build artifacts
+*.pyc
+__pycache__/
 *.o
 *.obj
+*.class
+*.exe
+*.dll
+*.so
+*.a
 *.out
-*.tmp
-*.log
 
-# Editor/IDE files
-.vscode/
-.idea/
+# Dependencies
+node_modules/
+venv/
+.venv/
+.env
+.env.local
+.env.*
+
+# Logs and temp files
+*.log
+*.tmp
 *.swp
 *.swo
+
+# Editors
+.vscode/
+.idea/
 
 # System files
 .DS_Store
 Thumbs.db
 
-# Environment files
-.env
-.env.local
-*.env.*
-
-# Coverage reports
+# Coverage
 coverage/
 htmlcov/
 .coverage
