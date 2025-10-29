@@ -1,1 +1,32 @@
-Nothing to output - the added file 'queue.cr' is a source code file (.cr extension, Crystal language) and should not be ignored. No build artifacts, dependencies, or temporary files are present in the changes.
+```
+# Compiled Java files
+*.class
+
+# Logs and temp files
+*.log
+*.tmp
+
+# Environment files
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+
+# Python cache (if present)
+__pycache__/
+*.pyc
+*.pyo
+
+# Build directories
+build/
+dist/
+target/
+
+# Dependencies
+node_modules/
+venv/
+.venv/
+```
