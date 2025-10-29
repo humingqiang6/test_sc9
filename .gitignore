@@ -1,31 +1,4 @@
 ```
-# Compiled files
-*.class
-
-# Dependencies
-lib/
-libs/
-jars/
-target/
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# Environment
-.env
-.env.local
-*.env.*
-
-# Editors
-.vscode/
-.idea/
-*.swp
-*.swo
-
-# Build artifacts
-build/
-dist/
-out/
+# Thrift generated files
+gen-*/
 ```
