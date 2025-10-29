@@ -1,1 +1,18 @@
-Nothing needs to be added to .gitignore for this change list, as it only contains a single Perl source file being added.
+```
+# System files
+*.swp
+*.swo
+*.tmp
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Logs
+*.log
+
+# Editor/IDE
+.vscode/
+.idea/
+```
