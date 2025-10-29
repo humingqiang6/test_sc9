@@ -1,25 +1,23 @@
 ```
 # Compiled and build artifacts
-*.o
-*.obj
-*.out
-
-# Dependencies
-vendor/
+*.ex
+*.exs
+compile_info_*.ex
+compiler_info_macro.ex
+example_usage.exs
+test_compiler_macro.exs
 
 # Logs and temp files
 *.log
 *.tmp
-
-# Environment
-.env
-.env.local
-*.env.*
+*.swp
 
 # Editors
 .vscode/
 .idea/
 
-# Docker
-.dockerignore
+# Environment
+.env
+.env.local
+*.env.*
 ```
