@@ -1,42 +1,104 @@
 ```
-# Temporary files
+# Temp files
 *.tmp
 *.swp
-*.swo
 
 # Logs
 *.log
 
-# Environment files
+# Environment
 .env
 .env.local
-*.env.*
+.env.
 
-# Editor/IDE files
+# Editors
 .vscode/
 .idea/
-*.swp
-*.swo
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.so
+*.egg-info/
+.eggs/
+
+# Compressed files
+*.zip
+*.gz
+*.tar
+*.tgz
+*.bz2
+*.xz
+*.7z
+*.rar
+*.zst
+*.lz4
+*.lzh
+*.cab
+*.arj
+*.rpm
+*.deb
+*.Z
+*.lz
+*.lzo
+*.tar.gz
+*.tar.bz2
+*.tar.xz
+*.tar.zst
+
+# Coverage
+coverage/
+htmlcov/
+.coverage
 
 # Build artifacts
 dist/
 build/
-target/
-*.o
-*.obj
 *.out
+*.exe
+*.dll
+*.so
+*.a
+*.obj
 
-# Dependencies
-node_modules/
-venv/
+# Virtual environments
 .venv/
-__pycache__/
-*.egg-info/
-.Python
-.pytest_cache/
+venv/
+env/
+ENV/
+
+# Node
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Gradle
+.gradle/
+build/
+
+# MyPy
 .mypy_cache/
 
-# System files
-.DS_Store
+# Pytest
+.pytest_cache/
+
+# Backup files
+*~
+*.bak
+*.swp
+*.swo
+
+# OS generated files
+.DS_Store?
+ehthumbs.db
+Icon?
 Thumbs.db
 ```
