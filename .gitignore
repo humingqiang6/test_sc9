@@ -1,31 +1,42 @@
-```
-# Makefile build artifacts
+```rust
+# Compiled and build artifacts
 *.o
 *.obj
-*.out
-*.a
-*.so
-*.dll
 *.exe
+*.dll
+*.so
+*.a
+*.out
 
-# Temp files
+# Dependencies
+target/
+Cargo.lock
+
+# Logs and temp files
+*.log
 *.tmp
 *.swp
 
-# Logs
-*.log
+# Editors
+.vscode/
+.idea/
 
-# Build directories
-build/
-dist/
-target/
+# Environment
+.env
+.env.local
+*.env.*
 
-# Dependencies
-node_modules/
-venv/
-.venv/
-__pycache__/
-.mypy_cache/
-.pytest_cache/
-.gradle/
+# Coverage
+coverage/
+htmlcov/
+.coverage
+
+# Rust-specific
+**/*.rs.bk
+```
+
+Wait, let me reconsider this. The only file added is `ownership_demo.rs` which is a Rust source file. There are no build artifacts, dependency directories, or temporary files in the changes. Following rule #6, since only source files are present, the output should be empty.
+
+```rust
+
 ```
