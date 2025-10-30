@@ -1,1 +1,31 @@
-Nothing should be ignored since only a source code file (.ml) was added.
+```
+# Compiled files
+*.class
+
+# Dependencies
+lib/
+libs/
+*.jar
+*.war
+*.ear
+
+# IDE
+.vscode/
+.idea/
+*.iml
+*.ipr
+*.iws
+
+# Logs
+*.log
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Temp files
+*.tmp
+*.temp
+*~
+```
