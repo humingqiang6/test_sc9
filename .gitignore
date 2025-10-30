@@ -1,17 +1,9 @@
-```gitignore
-# Compiled and build artifacts
-*.tsbuildinfo
-*.js
-*.js.map
-dist/
-build/
-# Dependencies
-node_modules/
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-# Editors
-.vscode/
-.idea/
+```
+# Environment files
+.env
+.env.local
+*.env.*
+
+# Configuration files that might contain sensitive data
+*config.ini
 ```
