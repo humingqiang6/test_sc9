@@ -1,1 +1,4 @@
-Nothing should be ignored based on the provided file changes. The only file added is a Solidity source file (.sol), which is source code and should not be ignored.
+```
+# Build system
+Makefile_*
+```
