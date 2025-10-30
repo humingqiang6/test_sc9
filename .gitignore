@@ -1,78 +1,60 @@
 ```
-# Terraform
-*.tfstate
-*.tfstate.*
-*.tfvars
-*.tfvars.json
-.terraform/
-.terraform.lock.hcl
-
-# Logs and temp files
-*.log
+# Temporary files
 *.tmp
+*.txt
 
-# Environment
+# Environment and config
 .env
 .env.local
 .env.*
 
-# Editors
-.vscode/
-.idea/
+# Logs
+*.log
+
+# Backup and swap files
 *.swp
 *.swo
 
-# OS
+# OS generated files
 .DS_Store
 Thumbs.db
 
-# Dependencies and build artifacts
+# Dependencies
 node_modules/
-__pycache__/
-*.pyc
-*.pyo
-*.pyd
-.Python
-env/
-venv/
 .venv/
+venv/
+__pycache__/
+.mypy_cache/
+.pytest_cache/
+.julia/
+zig*/
+julia-*/
+
+# Build artifacts
 dist/
 build/
 target/
-*.egg-info/
-.tox/
-.nox/
+*.out
+*.exe
+*.dll
+*.so
+*.a
+*.class
+
+# Coverage
 coverage/
 htmlcov/
 .coverage
-.mypy_cache/
-.pytest_cache/
-.hypothesis/
-.eggs/
-pip-log.txt
-pip-delete-this-directory.txt
-*.so
-*.dylib
-*.dll
-*.exe
-*.out
-*.o
-*.a
-*.obj
-*.class
-*.jar
-*.war
-*.ear
-*.tar
-*.tar.gz
-*.tar.bz2
-*.tar.xz
+
+# Compressed files
 *.zip
 *.gz
-*.rar
-*.7z
+*.tar
+*.tgz
 *.bz2
 *.xz
+*.7z
+*.rar
 *.zst
 *.lz4
 *.lzh
@@ -83,10 +65,8 @@ pip-delete-this-directory.txt
 *.Z
 *.lz
 *.lzo
-*.png
-*.jpg
-*.jpeg
-*.bmp
-*.gif
-*.webm
+*.tar.gz
+*.tar.bz2
+*.tar.xz
+*.tar.zst
 ```
