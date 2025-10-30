@@ -1,39 +1,14 @@
 ```
-# Dependencies
-node_modules/
+# Compiled and build artifacts
+*.pl~
 
-# Environment
-.env
-.env.local
-.env.*
-
-# Package manager
-package-lock.json
-
-# Logs
-*.log
-
-# Editor
-.vscode/
-.idea/
-
-# OS
-.DS_Store
-Thumbs.db
-
-# Temp files
+# Logs and temp files
 *.tmp
 *.swp
+*.log
 
-# Python
-__pycache__/
-*.pyc
-*.pyo
-*.pyd
-.Python
-venv/
-.venv/
-.env
-.env.local
-.env.*
+# Backup files
+*~
+*.bak
+*.backup
 ```
