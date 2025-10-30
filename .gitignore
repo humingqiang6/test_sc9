@@ -1,5 +1,24 @@
 ```
-# SQL query files - assuming this is a source file, not ignoring
-# No build artifacts, dependencies, or temp files detected in changes
-# Current .gitignore is empty and no new ignores needed
+# Compiled and build artifacts
+*.beam
+*.app
+ebin/
+*.o
+*.obj
+
+# Dependencies
+deps/
+_build/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+
+# Erlang specific
+.erlang.cookie
 ```
