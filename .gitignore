@@ -1,10 +1,19 @@
 ```
-# Compiled files
-*.class
+# Compiled and build artifacts
+*.nimble
+*.nims
+*.so
+*.dll
+*.exe
+*.o
+*.obj
+*.out
+build/
+dist/
 
 # Dependencies
-__pycache__/
-*.pyc
+.nimble/
+nimcache/
 
 # Logs and temp files
 *.log
@@ -19,4 +28,15 @@ __pycache__/
 # Editors
 .vscode/
 .idea/
+*.swp
+*.swo
+
+# Coverage and testing
+.coverage
+coverage/
+htmlcov/
+
+# OS generated files
+.DS_Store
+Thumbs.db
 ```
