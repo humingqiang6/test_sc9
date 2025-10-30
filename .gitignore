@@ -1,25 +1,32 @@
-```
-# Compiled and build artifacts
-*.pyc
-__pycache__/
-*.o
-*.obj
-
-# Dependencies
-.venv/
-venv/
-
-# Logs and temp files
+```yml
+# Ansible playbooks and temporary files
+*.retry
 *.log
+
+# Temporary files
 *.tmp
 *.swp
 
-# Environment
+# Environment files
 .env
 .env.local
 *.env.*
 
-# Editors
+# Editor/IDE files
 .vscode/
 .idea/
+*.swo
+
+# Coverage and test reports
+coverage/
+htmlcov/
+.coverage
+*.coverage
+
+# Logs
+*.log
+
+# Temporary directories
+tmp/
+temp/
 ```
