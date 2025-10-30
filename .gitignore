@@ -1,32 +1,4 @@
-```yml
-# Ansible playbooks and temporary files
-*.retry
-*.log
-
-# Temporary files
-*.tmp
-*.swp
-
-# Environment files
-.env
-.env.local
-*.env.*
-
-# Editor/IDE files
-.vscode/
-.idea/
-*.swo
-
-# Coverage and test reports
-coverage/
-htmlcov/
-.coverage
-*.coverage
-
-# Logs
-*.log
-
-# Temporary directories
-tmp/
-temp/
+```
+# Documentation
+*.md
 ```
