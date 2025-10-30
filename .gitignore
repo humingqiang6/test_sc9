@@ -1,5 +1,3 @@
 ```
-# Kubernetes configuration files
-*.yaml
-*.yml
+*.bas
 ```
