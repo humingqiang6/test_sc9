@@ -1,5 +1,19 @@
 ```
-# Temporary files
+# Config and temp files
 *.tmp
-tmp.*
+*.swp
+*.log
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+
+# System files
+.DS_Store
+Thumbs.db
 ```
