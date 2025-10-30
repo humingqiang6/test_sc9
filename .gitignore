@@ -1,4 +1,40 @@
 ```
-# XML files
-*.xml
+# Compiled and build artifacts
+*.solc
+*.abi
+*.bin
+*.hex
+*.log
+*.tmp
+*.swp
+
+# Dependencies
+node_modules/
+venv/
+.venv/
+__pycache__/
+*.egg-info/
+build/
+dist/
+target/
+
+# Environment
+.env
+.env.local
+.env.*
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Coverage
+coverage/
+htmlcov/
+.coverage
 ```
