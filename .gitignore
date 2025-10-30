@@ -1,15 +1,18 @@
 ```
-# Build artifacts
-zig-cache/
-zig-out/
-*.zig.cache
+# Compiled and build artifacts
+*.o
+*.obj
+*.out
 
 # Dependencies
-deps/
+__pycache__/
+*.pyc
+*.pyo
 
 # Logs and temp files
 *.log
 *.tmp
+*.swp
 
 # Environment
 .env
@@ -19,10 +22,13 @@ deps/
 # Editors
 .vscode/
 .idea/
-*.swp
-*.swo
 
-# System files
+# Backup files
+*~
+*.bak
+*.backup
+
+# OS generated files
 .DS_Store
 Thumbs.db
 ```
