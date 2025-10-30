@@ -1,17 +1,17 @@
 ```
 # Compiled and build artifacts
+*.swiftmodule
+*.swiftdoc
+*.sib
+*.sib~
 *.o
 *.obj
-*.ali
-*.so
-*.dll
-*.exe
-*.out
 
 # Dependencies
-lib/
-obj/
-*.gpr
+Pods/
+Carthage/
+.swiftlint.yml
+.packages/
 
 # Logs and temp files
 *.log
@@ -19,10 +19,25 @@ obj/
 *.swp
 
 # Editors
-.vscode/
-.idea/
+.xcodeproj/
+.xcworkspace/
+DerivedData/
+*.xcodeproj/
+*.xcworkspace/
+.project
+.settings/
 
-# System files
+# Environment
+.env
+.env.local
+.env.*
+
+# Coverage
+.coverage
+coverage/
+htmlcov/
+
+# OS generated files
 .DS_Store
 Thumbs.db
 ```
