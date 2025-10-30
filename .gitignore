@@ -1,8 +1,11 @@
-```powershell
-# PowerShell script related
-*.ps1
-*.psm1
-*.psd1
+```
+# Compiled and build artifacts
+*.pyc
+__pycache__/
+
+# Dependencies
+.venv/
+venv/
 
 # Logs and temp files
 *.log
@@ -18,7 +21,19 @@
 .vscode/
 .idea/
 
-# System files
-.DS_Store
-Thumbs.db
+# Coverage reports
+coverage/
+htmlcov/
+.coverage
+
+# MyPy cache
+.mypy_cache/
+
+# Pytest cache
+.pytest_cache/
+
+# Distribution artifacts
+dist/
+build/
+*.egg-info/
 ```
