@@ -1,4 +1,8 @@
 ```
-# Compiled and build artifacts
-*.v
+# PowerShell script files (if they are temporary/generated)
+*.ps1
+
+# Temp files
+*.tmp
+*.temp
 ```
