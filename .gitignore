@@ -1,5 +1,5 @@
-```
-# API response files
-*_api_response.json
-api_response.json
+(load_and_summary.R is an R source file, so no ignores needed)
+
+```gitignore
+
 ```
