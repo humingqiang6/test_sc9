@@ -1,15 +1,11 @@
 ```
 # Compiled and build artifacts
-*.o
-*.obj
-*.out
-
-# Dependencies
-vendor/
+*.pl~
 
 # Logs and temp files
-*.log
 *.tmp
+*.swp
+*.log
 
 # Environment
 .env
@@ -20,6 +16,7 @@ vendor/
 .vscode/
 .idea/
 
-# Docker
-.dockerignore
+# Backup files
+*~
+\#*\#
 ```
