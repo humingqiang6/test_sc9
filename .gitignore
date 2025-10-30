@@ -1,17 +1,4 @@
 ```
-# PowerShell cache and temp files
-*.ps1xml
-*.psc1
-*.psd1
-*.psm1
-# If there are any compiled or temporary PowerShell files
-*.tmp
-*.log
-# Editor/IDE files
-.vscode/
-*.swp
-*.swo
-# System files
-.DS_Store
-Thumbs.db
+# Docker
+docker-compose-webapp-db.yml
 ```
