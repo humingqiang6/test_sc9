@@ -1,1 +1,19 @@
-Nothing needs to be added to .gitignore since the only change is adding a Python source file (.py) which should not be ignored.
+```
+# Configuration and state files for Terraform
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfvars
+*.tfvars.json
+.crud.log
+
+# Sensible terraform plans (contains secrets)
+*.plan
+
+# Local backend file
+.terraform.tfstate.lock.info
+
+# Module and plugin cache
+.terraform/modules/
+.terraform/plugins/
+```
