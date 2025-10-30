@@ -1,4 +1,4 @@
 ```
-# GraphQL artifacts
-*.graphql
+# Configuration files
+*.toml
 ```
