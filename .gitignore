@@ -1,34 +1,27 @@
-```
-# Terraform files
-*.tf
-*.tfstate
-*.tfvars
-.terraform/
-
-# Temporary files
-*.tmp
-*.temp
-
-# Logs
+```matlab
+# MATLAB specific
+*.fig
+*.mat
+*.mex*
+*.mexw64
+*.mexa64
+*.mexmaci64
+*.p
+# Compiled files
+*.o
+*.obj
+*.out
+# Dependencies
+*.m
+# Logs and temp files
 *.log
-
-# Environment files
+*.tmp
+*.swp
+# Environment
 .env
 .env.local
-*.env.*
-
-# Editor/IDE files
+.env.*
+# Editors
 .vscode/
 .idea/
-*.swp
-*.swo
-
-# System files
-.DS_Store
-Thumbs.db
-
-# Backup files
-*~
-*.bak
-*.backup
 ```
