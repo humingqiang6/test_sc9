@@ -1,17 +1,1 @@
-```
-# Compiled and build artifacts
-*.beam
-*.o
-*.obj
-ebin/
-# Dependencies
-deps/
-_build/
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-# Editors
-.vscode/
-.idea/
-```
+Nothing to output - the added file 'hello.adb' is a source code file (.adb is an Ada source file) and no build artifacts, dependencies, or temporary files are present in the changes.
