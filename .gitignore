@@ -1,1 +1,8 @@
-Nothing to output - the added file 'HelloWorld.java' is a source code file and should not be ignored.
+```yml
+# YAML files that might be auto-generated
+*.yml
+*.yaml
+
+# If these are config files that shouldn't be ignored, remove the above lines
+# For now, assuming they might be generated/config files based on naming
+```
