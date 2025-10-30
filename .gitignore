@@ -1,10 +1,30 @@
 ```
 # Compiled and build artifacts
-*.pl~
+*.dart.js
+*.js
+*.map
+build/
+dist/
+*.o
+*.obj
+*.exe
+*.dll
+*.so
+*.a
+*.out
+
+# Dependencies
+.pub/
+.dart_tool/
+build/
+packages/
+*.packages
 
 # Logs and temp files
-*.tmp
 *.log
+*.tmp
+*.swp
+*.swo
 
 # Environment
 .env
@@ -15,51 +35,23 @@
 .vscode/
 .idea/
 *.swp
-
-# Dependencies
-node_modules/
-venv/
-.venv/
-__pycache__/
-.mypy_cache/
-.pytest_cache/
-dist/
-build/
-target/
-.gradle/
-julia-*/
-zig*/
-
-# System files
-.DS_Store
-Thumbs.db
+*.swo
 
 # Coverage
 coverage/
-htmlcov/
-.coverage
+*.lcov
 
-# Common compressed files
-*.zip
-*.gz
-*.tar
-*.tgz
-*.bz2
-*.xz
-*.7z
-*.rar
-*.zst
-*.lz4
-*.lzh
-*.cab
-*.arj
-*.rpm
-*.deb
-*.Z
-*.lz
-*.lzo
-*.tar.gz
-*.tar.bz2
-*.tar.xz
-*.tar.zst
+# Other common ignores
+.DS_Store
+Thumbs.db
+```
+
+Wait, I need to reconsider this. The added files are just Dart source files (.dart), which are source code and should not be ignored. Let me check again:
+
+The added files are `bdf292edf2fb92a6.dart` and `greeting_widget_12345.dart` - these are Dart source files, not build artifacts or dependencies.
+
+Since only source files are being added and no build artifacts, dependencies, or temporary files are present in the change list, the output should be empty.
+
+```dart
+
 ```
