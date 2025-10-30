@@ -1,8 +1,24 @@
 ```
-# Environment
-.env.local
+# Compiled and build artifacts
+*.php~
+*.php.bak
+*.tmp
 
-# Docker
-.dockerenv
-!docker-compose-webapp-db.yml
+# Environment
+.env
+.env.local
+.env.*
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Logs
+*.log
+
+# Dependencies
+vendor/
+node_modules/
 ```
