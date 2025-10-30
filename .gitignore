@@ -1,1 +1,1 @@
-Nothing needs to be added to .gitignore since only a single Fortran source file (.f90) was added, which is a source code file that should be tracked in version control.
+Nothing to ignore - the added file 'fatorial.pl' is a source code file (.pl indicates Perl source code) and there are no build artifacts, dependencies, or temporary files in the changes list.
