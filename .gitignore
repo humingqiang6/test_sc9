@@ -1,1 +1,40 @@
-Nothing should be ignored based on the provided file changes. The only added file is `hello_zig_program.zig`, which is a source code file and should not be ignored.
+```
+# Compiled and build artifacts
+*.o
+*.obj
+*.hi
+*.chi
+*.chs
+*.dyn_o
+*.dyn_hi
+
+# Dependencies
+.cabal-sandbox/
+cabal-dev/
+dist/
+dist-newstyle/
+*.o
+*.hi
+*.chi
+*.chs
+*.dyn_o
+*.dyn_hi
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Coverage
+coverage/
+htmlcov/
+.coverage
+```
