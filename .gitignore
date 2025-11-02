@@ -1,11 +1,6 @@
 ```
-# Compiled and build artifacts
-*.pyc
-__pycache__/
-
 # Dependencies
-venv/
-.venv/
+node_modules/
 
 # Logs and temp files
 *.log
@@ -20,4 +15,9 @@ venv/
 # Editors
 .vscode/
 .idea/
+
+# Build artifacts
+dist/
+build/
+*.js.map
 ```
