@@ -1,1 +1,5 @@
-Nothing should be ignored since only Python source files (.py) were added and no build artifacts, dependencies, or temporary files are present in the changes.
+```
+# VBA files are source code - don't ignore them
+# ExcelFormat_bQxUwwx6uy_20251102_111316.vba
+# excel_formatter.vba
+```
