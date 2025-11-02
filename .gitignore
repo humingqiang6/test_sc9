@@ -1,32 +1,3 @@
-```
-# Compiled Java files
-*.class
+(button-style-7832.css is a source file, so no ignores needed)
 
-# Logs and temp files
-*.log
-*.tmp
-
-# Environment files
-.env
-.env.local
-*.env.*
-
-# Editors
-.vscode/
-.idea/
-
-# Python cache (if present)
-__pycache__/
-*.pyc
-*.pyo
-
-# Build directories
-build/
-dist/
-target/
-
-# Dependencies
-node_modules/
-venv/
-.venv/
-```
+(empty - output nothing)
