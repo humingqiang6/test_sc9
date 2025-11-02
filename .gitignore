@@ -1,1 +1,13 @@
-(product_table_42.md is a markdown file, which is a source/config file, so nothing should be ignored)
+```
+# Compiled and build artifacts
+*.pl~
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+```
