@@ -1,27 +1,39 @@
 ```
-# Zig build artifacts and tools
-zig-*/
-zig-cache/
-zig-out/
-
-# Compiled binaries
 *.o
 *.obj
 *.out
-*.bin
-
-# Dependencies
-zig-linux-x86_64-0.13.0/
-
-# Logs and temp files
-*.log
+*.exe
+*.dll
+*.so
+*.a
+*.pyc
+*.class
+*.swp
+*.swo
 *.tmp
-
-# System files
+*.log
+*.env
+*.env.local
+*.env.*
 .DS_Store
 Thumbs.db
-
-# Compressed files
+node_modules/
+venv/
+.venv/
+__pycache__/
+dist/
+build/
+target/
+.gradle/
+.mypy_cache/
+.pytest_cache/
+.coverage
+coverage/
+htmlcov/
+.julia/
+zig*/
+.vscode/
+.idea/
 *.zip
 *.gz
 *.tar
@@ -44,4 +56,10 @@ Thumbs.db
 *.tar.bz2
 *.tar.xz
 *.tar.zst
+*.png
+*.jpg
+*.jpeg
+*.bmp
+*.gif
+*.webm
 ```
