@@ -1,31 +1,44 @@
-```
-# Environment files
-.env
-.env.local
-*.env.*
+```python
+# Compiled and build artifacts
+*.pyc
+__pycache__/
 
-# Logs and temporary files
+# Dependencies
+.venv/
+venv/
+node_modules/
+
+# Logs and temp files
 *.log
 *.tmp
 *.swp
+
+# Environment
+.env
+.env.local
+*.env.*
 
 # Editors
 .vscode/
 .idea/
 
-# Python
-__pycache__/
+# Coverage
+.coverage
+coverage/
+htmlcov/
+
+# Python specific
 *.pyc
 *.pyo
 *.pyd
-
-# Dependencies
-venv/
-.venv/
-env/
-.ENV/
-
-# Build artifacts
-build/
+.Python
+*.so
+*.egg-info/
 dist/
+build/
+*.egg
+
+# System files
+.DS_Store
+Thumbs.db
 ```
