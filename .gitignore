@@ -1,1 +1,9 @@
-(empty)
+```
+# Environment files
+.env
+.env.local
+*.env.*
+
+# Configuration files with sensitive patterns
+*config*.ini
+```
