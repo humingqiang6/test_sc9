@@ -1,28 +1,4 @@
-```
-# Compiled and build artifacts
-*.o
-*.obj
-*.ali
-*.so
-*.dll
-*.exe
-*.out
-
-# Dependencies
-lib/
-obj/
-*.gpr
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# Editors
-.vscode/
-.idea/
-
-# System files
-.DS_Store
-Thumbs.db
+```markdown
+# No build artifacts, dependencies, or temp files detected
+# Only README files added, no ignores needed
 ```
