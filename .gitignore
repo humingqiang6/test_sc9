@@ -1,3 +1,4 @@
 ```
-*.class
+# Generated rules based on file changes
+Makefile_*
 ```
