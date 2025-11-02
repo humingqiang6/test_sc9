@@ -1,26 +1,4 @@
 ```
-# Thrift generated files
-*.thrift.g
-*.thrift.c
-*.thrift.h
-*.thrift.js
-*.thrift.py
-*.thrift.java
-*.thrift.rb
-*.thrift.php
-*.thrift.go
-*.thrift.perl
-*.thrift.cpp
-*.thrift.st
-*.thrift.csharp
-*.thrift.ocoa
-*.thrift.d
-*.thrift.dart
-*.thrift.lua
-*.thrift.php
-*.thrift.rs
-*.thrift.scala
-*.thrift.swift
-*.thrift.ts
-gen-*/
+# Temporary Dockerfiles
+Dockerfile.*
 ```
