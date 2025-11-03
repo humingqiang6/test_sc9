@@ -1,13 +1,21 @@
 ```
-# Script files that might be temporary or generated
-*.sh
+# Kubernetes/YAML deployment files don't need special ignores
+# Only ignoring common temp/build artifacts that might be created
 
-# Backup files
-*~
-*.bak
-*.backup
-
-# Temporary files
+# Logs and temp files
+*.log
 *.tmp
-*.temp
+*.swp
+
+# Environment
+.env
+.env.local
+.env.*
+
+# Editors
+.vscode/
+.idea/
+
+# Dependencies (if any get created)
+node_modules/
 ```
