@@ -2,9 +2,12 @@
 # Compiled and build artifacts
 *.pyc
 __pycache__/
-*.class
 *.o
 *.obj
+dist/
+build/
+target/
+*.class
 *.exe
 *.dll
 *.so
@@ -12,39 +15,360 @@ __pycache__/
 *.out
 
 # Dependencies
-node_modules/
-venv/
 .venv/
-.env
-.env.local
-*.env.*
-
-# Build directories
-dist/
-build/
-target/
-.gradle/
+venv/
+node_modules/
+.julia/
+zig*/
+.jest/
+.nyc_output/
+coverage/
+htmlcov/
+.coverage
 
 # Logs and temp files
 *.log
 *.tmp
 *.swp
 *.swo
+*.bak
+*.cache
+
+# Environment
+.env
+.env.local
+.env.*
+.envrc
 
 # Editors
 .vscode/
 .idea/
+*.swp
+*.swo
+Thumbs.db
+.DS_Store
 
-# System files
+# OS
 .DS_Store
 Thumbs.db
 
-# Coverage
-coverage/
-htmlcov/
-.coverage
+# Compressed files
+*.zip
+*.gz
+*.tar
+*.tgz
+*.bz2
+*.xz
+*.7z
+*.rar
+*.zst
+*.lz4
+*.lzh
+*.cab
+*.arj
+*.rpm
+*.deb
+*.Z
+*.lz
+*.lzo
+*.tar.gz
+*.tar.bz2
+*.tar.xz
+*.tar.zst
 
-# Cache directories
+# Testing
 .mypy_cache/
 .pytest_cache/
+.nyc_output/
+coverage/
+
+# Build systems
+.gradle/
+.cargo/
+.pip/
+.waf/
+.ninja/
+
+# Documentation
+_site/
+_doc/
+docs/_build/
+
+# Python specific
+*.pyc
+__pycache__/
+*.pyo
+*.pyd
+.Python
+*.so
+*.egg-info/
+.eggs/
+.coverage
+.tox/
+.hypothesis/
+
+# JavaScript/Node specific
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+dist/
+build/
+*.min.js
+*.min.css
+
+# Java specific
+*.class
+*.jar
+*.war
+*.ear
+target/
+.gradle/
+build/
+
+# C/C++ specific
+*.o
+*.a
+*.so
+*.dll
+*.exe
+*.out
+*.obj
+*.ilk
+*.pdb
+*.sdf
+*.suo
+*.tlog
+*.vspscc
+*.vssscc
+*.dep
+*.d
+*.pyc
+*.pyo
+*.pyd
+*.so
+*.egg-info/
+.eggs/
+.coverage
+.tox/
+.hypothesis/
+
+# Go specific
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+*.test
+*.prof
+vendor/
+
+# Ruby specific
+*.gem
+*.rbc
+.bundle/
+.coverage
+.inst/
+.jruby/
+.rake
+.rbc
+.rbi
+.sass-cache
+.rbx/
+vendor/bundle/
+vendor/cache/
+vendor/gems/
+vendor/ruby/
+
+# Rust specific
+target/
+Cargo.lock
+*.so
+*.dylib
+*.dll
+
+# .NET specific
+bin/
+obj/
+*.sln
+*.csproj.user
+*.userprefs
+*.pidb
+*.user
+*.aps
+*.pch
+*.vspscc
+*.vssscc
+*.xproj
+*.log
+*.suo
+*.userosscache
+*.sln.docstates
+*.userprefs
+[Nn]uget.packages.config
+project.lock.json
+packages/
+*.TestResults/
+*.trx
+
+# Compression
+*.7z
+*.rar
+*.zip
+*.gz
+*.bz2
+*.tar
+*.tgz
+*.tbz
+*.txz
+*.lz
+*.lzma
+*.lzo
+*.xz
+*.z
+*.Z
+*.zst
+*.lz4
+*.lzh
+*.cab
+*.arj
+
+# Images (do not ignore - they should be committed)
+# *.png
+# *.jpg
+# *.jpeg
+# *.bmp
+# *.gif
+# *.webm
+# *.svg
+# *.ico
+# *.tiff
+# *.tif
+# *.webp
+# *.avif
+# *.apng
+
+# Video
+*.mp4
+*.avi
+*.mov
+*.wmv
+*.flv
+*.mkv
+*.webm
+*.m4v
+*.3gp
+*.3g2
+*.mxf
+*.roq
+*.vob
+*.ogv
+*.mpg
+*.mpeg
+*.m2v
+*.mpe
+*.m1v
+*.m4v
+*.f4v
+*.f4p
+*.f4a
+*.f4b
+*.mod
+*.tod
+*.qt
+*.yuv
+*.viv
+*.asf
+*.amv
+*.dmv
+*.dpg
+*.fli
+*.flc
+*.sol
+*.mng
+*.mjp
+*.mjpeg
+*.m1v
+*.m2v
+*.m4e
+*.m1s
+*.m2s
+*.m1t
+*.m2t
+*.mts
+*.m2ts
+*.ts
+*.tpr
+*.tpl
+*.tp
+*.trp
+*.vdr
+*.vro
+*.ogm
+*.m2p
+*.m2t
+*.m2ts
+*.mts
+*.mtv
+*.mvb
+*.mxf
+*.mxg
+*.nsv
+*.nuv
+*.ogv
+*.ogx
+*.ps
+*.rec
+*.rm
+*.rmvb
+*.rpl
+*.scm
+*.smi
+*.smil
+*.smk
+*.sml
+*.spl
+*.ssm
+*.str
+*.tix
+*.tkx
+*.viv
+*.vivo
+*.vob
+*.vro
+*.wm
+*.wmv
+*.wmx
+*.wvx
+*.yuv
+*.webm
+*.3g2
+*.3gp
+*.asf
+*.avi
+*.divx
+*.drc
+*.f4v
+*.flv
+*.m2v
+*.m4v
+*.mkv
+*.mov
+*.mp4
+*.mpe
+*.mpeg
+*.mpg
+*.mpl
+*.mvp
+*.ogm
+*.ogv
+*.qt
+*.rm
+*.rmvb
+*.rv
+*.svi
+*.vob
+*.webm
+*.wmv
+*.yuv
 ```
