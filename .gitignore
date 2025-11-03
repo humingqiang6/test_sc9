@@ -1,18 +1,37 @@
 ```
 # Compiled and build artifacts
-*.pl~
-
-# Logs and temp files
+*.vcd
+*.fst
 *.log
 *.tmp
-*.swp
+*.out
+*.bin
+*.obj
+*.o
+
+# Simulation and synthesis outputs
+sim/
+build/
+target/
+synth/
 
 # Editors
+.vim/
 .vscode/
 .idea/
 
-# Environment
+# Environment and temp files
 .env
 .env.local
-.env.*
+*.env.*
+*.swp
+*.swo
+*~
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
 ```
