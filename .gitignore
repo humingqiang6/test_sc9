@@ -1,1 +1,41 @@
-Nothing to output - the change list contains only a Solidity source file (.sol) which should not be ignored.
+```
+# TypeScript/JavaScript build artifacts
+*.js
+*.js.map
+*.tsbuildinfo
+
+# Dependencies
+node_modules/
+
+# Logs and temp files
+*.log
+*.tmp
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Coverage
+coverage/
+htmlcov/
+*.coverage
+
+# Distribution/Build directories
+dist/
+build/
+out/
+lib/
+
+# Temporary files
+*.tmp
+*.temp
+.DS_Store
+Thumbs.db
+```
