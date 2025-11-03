@@ -1,4 +1,1 @@
-```
-# Docker related
-Dockerfile*
-```
+Nothing should be ignored since the added file 'random_file_function.hs' is a source code file (.hs extension indicates Haskell source code), and there are no build artifacts, dependencies, or temporary files in the changes.
