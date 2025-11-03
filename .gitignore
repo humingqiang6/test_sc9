@@ -1,1 +1,37 @@
-(script_79887a0e3149fd5f.ps1 is a PowerShell script file, which is a source code file and should not be ignored)
+```
+# Compiled and build artifacts
+*.o
+*.obj
+*.hi
+*.chi
+*.chs
+
+# Dependencies
+.stack-work/
+.cabal-sandbox/
+dist/
+dist-newstyle/
+*.cabal.project.local
+cabal.project.local~
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*~
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Coverage
+coverage/
+htmlcov/
+.coverage
+```
