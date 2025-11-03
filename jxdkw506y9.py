@@ -1,0 +1,58 @@
+import requests
+import random
+import string
+import os
+
+def call_rest_api():
+    """
+    Function to call a REST API and return the response
+    """
+    # Using JSONPlaceholder as a sample API
+    url = "https://jsonplaceholder.typicode.com/posts/1"
+    
+    try:
+        response = requests.get(url)
+        response.raise_for_status()  # Raises an HTTPError for bad responses
+        
+        print(f"Status Code: {response.status_code}")
+        print(f"Response: {response.json()}")
+        
+        return response.json()
+    
+    except requests.exceptions.RequestException as e:
+        print(f"An error occurred: {e}")
+        return None
+
+def generate_random_filename():
+    """
+    Generate a random filename with .py extension
+    """
+    random_name = ''.join(random.choices(string.ascii_lowercase + string.digits, k=10))
+    return f"{random_name}.py"
+
+def save_current_script_to_random_file():
+    """
+    Save the current script to a randomly named .py file
+    """
+    # Read the content of the current file
+    current_file_path = __file__
+    with open(current_file_path, 'r') as f:
+        script_content = f.read()
+    
+    # Generate a random filename
+    random_filename = generate_random_filename()
+    
+    # Write the content to the random filename
+    with open(random_filename, 'w') as f:
+        f.write(script_content)
+    
+    print(f"Script saved to {random_filename}")
+    return random_filename
+
+if __name__ == "__main__":
+    # Call the API
+    api_data = call_rest_api()
+    
+    # Save this script to a random file
+    saved_filename = save_current_script_to_random_file()
+    print(f"Successfully saved to: {saved_filename}")
