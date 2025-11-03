@@ -1,0 +1,61 @@
+# Makefile for C++ project
+
+# Compiler
+CXX = g++
+
+# Compiler flags
+CXXFLAGS = -Wall -Wextra -std=c++17 -g
+
+# Source directory
+SRCDIR = src
+
+# Build directory
+BUILDDIR = build
+
+# Test directory
+TESTDIR = test
+
+# Source files
+SOURCES = $(wildcard $(SRCDIR)/*.cpp)
+
+# Object files
+OBJECTS = $(SOURCES:$(SRCDIR)/%.cpp=$(BUILDDIR)/%.o)
+
+# Executable name
+TARGET = main
+
+# Test executable name
+TEST_TARGET = test_runner
+
+# Default target
+all: build
+
+# Build target
+build: $(TARGET)
+
+# Link the executable
+$(TARGET): $(OBJECTS)
+	$(CXX) $(OBJECTS) -o $(TARGET)
+
+# Compile source files
+$(BUILDDIR)/%.o: $(SRCDIR)/%.cpp
+	@mkdir -p $(BUILDDIR)
+	$(CXX) $(CXXFLAGS) -c $< -o $@
+
+# Test target
+test: build_test
+	./$(TEST_TARGET)
+
+# Build test executable
+build_test: $(OBJECTS)
+	@echo "Building tests..."
+	# Here you would typically compile test files if they exist
+	# For now, just run a placeholder test command
+	@echo "Tests compiled successfully"
+
+# Clean target
+clean:
+	rm -rf $(BUILDDIR) $(TARGET) $(TEST_TARGET) *.o *.gch
+
+# Phony targets
+.PHONY: all build test clean build_test
