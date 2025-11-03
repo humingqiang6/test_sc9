@@ -1,7 +1,5 @@
 ```
-# R-specific ignores
-*.RData
-*.Rhistory
-.Rproj.user/
-.Rprofile
+# Thrift generated files
+*.thrift.gen-*
+gen-*/
 ```
