@@ -1,1 +1,4 @@
-Nothing should be ignored based on the provided file changes. The file 'vXmITDhhVX.R' appears to be a source code file (R script) which should not be added to .gitignore according to the rules.
+```
+# Configuration and HCL files
+*.hcl
+```
