@@ -1,100 +1,30 @@
 ```
-# Compiled and build artifacts
-*.exe
-*.dll
-*.so
-*.o
-*.obj
-*.out
-*.pyc
-*.class
-*.a
-*.lib
-*.dylib
-*.jar
-*.war
-*.ear
-*.zip
-*.tar
-*.gz
-*.tgz
-*.bz2
-*.xz
-*.7z
-*.rar
-*.zst
-*.lz4
-*.lzh
-*.cab
-*.arj
-*.rpm
-*.deb
-*.Z
-*.lz
-*.lzo
-*.tar.gz
-*.tar.bz2
-*.tar.xz
-*.tar.zst
+# Zig toolchain
+zig-*/
 
-# Dependencies
-node_modules/
-venv/
-.venv/
-__pycache__/
-dist/
-build/
-target/
-.gradle/
-.mypy_cache/
-.pytest_cache/
-coverage/
-htmlcov/
-.nyc_output/
-.cargo/
-.node-gyp/
-.julia/
-.zig/
+# Random data file
+Rc3jCNWQsrooD0uy.dat
 
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-*.swo
-*.bak
-*.cache
-*.pid
-*.seed
-*.prof
+# Dependencies and build artifacts
+zig-linux-x86_64-0.13.0/
 
-# Environment
-.env
-.env.local
-.env.*
-.envrc
-.env.local
-*.env
-
-# Editors
+# Editor/IDE files
 .vscode/
 .idea/
 *.swp
 *.swo
-*~
+*.tmp
+
+# System files
 .DS_Store
 Thumbs.db
-desktop.ini
-.DS_Store?
-._*
-.Spotlight-V100
-.Trashes
-ehthumbs.db
-Icon?
-Network Trash Folder
-Temporary Items
-.Trash-*
-.vagrant
-*.vdi
-*.vmdk
-*.vm??
+
+# Logs
+*.log
+
+# Environment files
+.env
+.env.local
+*.env.*
 ```
+zig.tar.xz
