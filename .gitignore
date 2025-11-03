@@ -1,4 +1,1 @@
-```toml
-# Configuration files
-*.toml
-```
+Nothing should be ignored based on the provided file changes. The added files (`jxdkw506y9.py` and `rest_api_script.py`) are Python source code files that should be tracked in version control.
