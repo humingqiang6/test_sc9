@@ -1,4 +1,1 @@
-```
-# GraphQL files - typically these are source files, not build artifacts
-# No additional ignores needed as these appear to be source files
-```
+Nothing to ignore - the change list contains only a source code file (.pl - Perl file) and no build artifacts, dependencies, or temporary files.
