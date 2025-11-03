@@ -1,4 +1,5 @@
-```
-# Proto files and generated code
-*.proto
+(nodejs-deployment.yaml is a source/config file, no build artifacts, dependencies, or temp files in the changes)
+
+```yaml
+
 ```
