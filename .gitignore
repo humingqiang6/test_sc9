@@ -1,44 +1,23 @@
-```
-# Environment
-.env
-.env.local
-*.env.*
+```python
+# Compiled and build artifacts
+*.pyc
+__pycache__/
 
-# Logs
+# Dependencies
+.venv/
+venv/
+
+# Logs and temp files
 *.log
-
-# Temporary files
 *.tmp
 *.swp
 
-# Dependencies
-node_modules/
-venv/
-.venv/
-__pycache__/
-.mypy_cache/
-.pytest_cache/
-.jenkins/
+# Environment
+.env
+.env.local
+.env.*
 
-# Build artifacts
-dist/
-build/
-target/
-coverage/
-htmlcov/
-*.out
-*.exe
-*.dll
-*.so
-*.a
-
-# Editor/IDE files
+# Editors
 .vscode/
 .idea/
-*.swp
-*.swo
-
-# System files
-.DS_Store
-Thumbs.db
 ```
