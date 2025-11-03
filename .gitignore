@@ -1,1 +1,37 @@
-Nothing to output - the added file '3y3sxs5ddv.py' is a source code file and should not be ignored.
+```
+# Compiled Haskell files
+*.o
+*.hi
+*.chi
+*.chs.h
+*.dyn_o
+*.dyn_hi
+
+# Cabal build artifacts
+dist/
+dist-newstyle/
+.cabal-sandbox/
+cabal.sandbox.config
+
+# Stack build artifacts
+.stack-work/
+
+# GHCi files
+.hpc/
+.hsenv/
+
+# Editor/IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Logs and temp files
+*.log
+*.tmp
+
+# Environment files
+.env
+.env.local
+*.env.*
+```
