@@ -1,37 +1,43 @@
 ```
-# Compiled and build artifacts
-*.o
-*.obj
-*.out
-# Executables
-find_max
-# Logs and temp files
-*.tmp
+# Environment
+.env
+.env.local
+*.env.*
+
+# Logs
 *.log
-# Coverage
-coverage/
-htmlcov/
-.coverage
-# Dependency directories
+
+# Temporary files
+*.tmp
+*.swp
+
+# Dependencies
 node_modules/
 venv/
 .venv/
 __pycache__/
 .mypy_cache/
 .pytest_cache/
+.jenkins/
+
+# Build artifacts
 dist/
 build/
 target/
-.gradle/
-# Environment
-.env
-.env.local
-*.env.*
-# Editors
+coverage/
+htmlcov/
+*.out
+*.exe
+*.dll
+*.so
+*.a
+
+# Editor/IDE files
 .vscode/
 .idea/
 *.swp
 *.swo
+
 # System files
 .DS_Store
 Thumbs.db
