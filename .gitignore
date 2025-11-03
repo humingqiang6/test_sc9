@@ -1,1 +1,16 @@
-Nothing to output - the change list contains only a source code file (.scala) and no build artifacts, dependencies, or temp files that need to be ignored.
+```
+# Script backup files
+*.sh.backup
+*.sh~
+backup_*.sh
+
+# Temporary files
+*.tmp
+*.swp
+*~
+
+# Environment files
+.env
+.env.local
+*.env.*
+```
