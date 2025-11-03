@@ -1,1 +1,49 @@
-Nothing should be ignored in this case, as the added file 'CzxKWTF1jm.hs' is a source code file (.hs extension indicates Haskell source code) and there are no build artifacts, dependencies, or temporary files in the changes list.
+```
+# LaTeX auxiliary files
+*.aux
+*.log
+*.toc
+*.lof
+*.lot
+*.out
+*.bbl
+*.blg
+*.idx
+*.ind
+*.ilg
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+*.synctex
+*.nav
+*.snm
+*.vrb
+*.run.xml
+*.bcf
+*.ist
+*.glg
+*.glo
+*.gls
+*.acn
+*.acr
+*.alg
+*.glstex
+*.glsdefs
+
+# TeX build directories
+_build/
+build/
+_dist/
+dist/
+
+# Editor files
+*.swp
+*.swo
+*.tmp
+*.bak
+*.backup
+
+# System files
+.DS_Store
+Thumbs.db
+```
