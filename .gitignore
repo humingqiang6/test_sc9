@@ -1,13 +1,11 @@
-```
 # Compiled and build artifacts
-*.pyc
-__pycache__/
 *.o
 *.obj
 *.class
-*.dll
+*.pyc
+__pycache__/
 *.so
-*.a
+*.dll
 *.exe
 *.out
 
@@ -23,7 +21,6 @@ venv/
 *.log
 *.tmp
 *.swp
-*.swo
 
 # Editors
 .vscode/
@@ -37,18 +34,6 @@ Thumbs.db
 coverage/
 htmlcov/
 .coverage
-
-# Build directories
-dist/
-build/
-target/
-.gradle/
-
-# Python specific
-*.pyc
-__pycache__/
-.mypy_cache/
-.pytest_cache/
 
 # Compressed files
 *.zip
@@ -73,4 +58,3 @@ __pycache__/
 *.tar.bz2
 *.tar.xz
 *.tar.zst
-```
