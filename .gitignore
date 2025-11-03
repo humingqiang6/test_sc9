@@ -1,25 +1,48 @@
 ```
-# Dart tooling
-.dart_tool/
-# Build outputs
-build/
-dist/
+# Compiled and build artifacts
+*.pyc
+__pycache__/
+*.o
+*.obj
+*.out
+
+# Dependencies
+.venv/
+venv/
+node_modules/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
 # Environment
 .env
 .env.local
 *.env.*
-# Logs
-*.log
-# Temporary files
-*.tmp
-*.swp
-# Editor/IDE
+
+# Editors
 .vscode/
 .idea/
-*.iml
-*.ipr
-*.iws
-# OS generated files
+
+# Coverage
+.coverage
+coverage/
+htmlcov/
+
+# Python specific
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.so
+*.egg-info/
+dist/
+build/
+*.egg
+*.zip
+
+# System files
 .DS_Store
 Thumbs.db
 ```
