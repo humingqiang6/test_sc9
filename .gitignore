@@ -1,19 +1,7 @@
 ```
-# Config and temp files
-*.tmp
-*.swp
-*.log
+# Compiled Java class files
+*.class
 
-# Environment
-.env
-.env.local
-*.env.*
-
-# Editors
-.vscode/
-.idea/
-
-# System files
-.DS_Store
-Thumbs.db
+# Dependencies
+lib/
 ```
