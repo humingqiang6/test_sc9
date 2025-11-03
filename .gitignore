@@ -1,35 +1,37 @@
 ```
-# Configuration files
-*.ini
+# Compiled and build artifacts
+*.o
+*.obj
+*.out
 
-# Environment files
-.env
-.env.local
-*.env.*
+# Dependencies
+vendor/
 
 # Logs and temp files
 *.log
 *.tmp
 
+# Environment
+.env
+.env.local
+*.env.*
+
 # Editors
 .vscode/
 .idea/
 
-# Dependencies
-node_modules/
-.venv/
-venv/
-__pycache__/
-.mypy_cache/
-.pytest_cache/
-dist/
-build/
-target/
-.gradle/
-
-# System files
+# OS generated files
 .DS_Store
 Thumbs.db
+
+# Coverage reports
+coverage/
+htmlcov/
+*.coverage
+
+# Build directories (Go specific)
+bin/
+obj/
 
 # Compressed files
 *.zip
@@ -54,15 +56,4 @@ Thumbs.db
 *.tar.bz2
 *.tar.xz
 *.tar.zst
-
-# Compiled files
-*.pyc
-*.class
-*.o
-*.exe
-*.dll
-*.so
-*.a
-*.obj
-*.out
 ```
