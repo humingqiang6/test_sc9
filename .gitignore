@@ -1,9 +1,4 @@
-```python
-# Compiled Python files
-*.pyc
-__pycache__/
-
-# Test files (if they follow common patterns)
-*.py~test
-test_*.py
+```
+# Protocol buffers
+*.proto
 ```
