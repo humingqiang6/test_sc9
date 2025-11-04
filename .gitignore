@@ -1,33 +1,36 @@
 ```
 # Compiled and build artifacts
-*.nimble
-*.nims
-*.so
-*.dll
-*.exe
+*.pyc
+__pycache__/
 *.o
 *.obj
+dist/
+build/
+target/
+*.class
+*.exe
+*.dll
+*.so
+*.a
 *.out
 
 # Dependencies
-.nimble/
-nimcache/
+node_modules/
+venv/
+.venv/
+.env
+.env.local
+.env.*
 
 # Logs and temp files
 *.log
 *.tmp
 *.swp
-
-# Environment
-.env
-.env.local
-*.env.*
+*.swo
 
 # Editors
 .vscode/
 .idea/
-*.swp
-*.swo
 
 # System files
 .DS_Store
@@ -38,8 +41,92 @@ coverage/
 htmlcov/
 .coverage
 
-# Build and distribution
-dist/
+# Compressed files
+*.zip
+*.gz
+*.tar
+*.tgz
+*.bz2
+*.xz
+*.7z
+*.rar
+*.zst
+*.lz4
+*.lzh
+*.cab
+*.arj
+*.rpm
+*.deb
+*.Z
+*.lz
+*.lzo
+*.tar.gz
+*.tar.bz2
+*.tar.xz
+*.tar.zst
+
+# Python specific
+*.pyc
+__pycache__/
+*.pyo
+*.pyd
+.Python
+*.so
+.Python
+*.egg-info/
+.eggs/
+.coverage
+htmlcov/
+.pytest_cache/
+.mypy_cache/
+.tox/
+.coverage
+.nox/
+*.coverage
+.coverage.*
+.pytest_cache/
+__pycache__/
+*.py[cod]
+*$py.class
+*$pycache$*
+**/__pycache__/
+**/*.py[co]
+*.so
+.Python
 build/
-target/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+.pytest_cache/
+.hypothesis/
+.coverage
+.coverage.*
+.nox/
+.tox/
+.coverage
+htmlcov/
+.coverage.xml
+.coverage.json
+.coverage.lcov
+.coverage.txt
+.coverage.html
+.coverage.svg
+.coverage.xml
+.coverage.json
+.coverage.lcov
+.coverage.txt
+.coverage.html
+.coverage.svg
 ```
