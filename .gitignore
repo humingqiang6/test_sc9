@@ -1,4 +1,3 @@
-```
-# Temporary Dockerfiles
-Dockerfile.*
-```
+(config.toml is a source/config file, not a build artifact or dependency, so no ignores needed)
+
+(empty - output nothing)
