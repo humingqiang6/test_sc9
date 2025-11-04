@@ -1,1 +1,28 @@
-Nothing to ignore - the change list contains only a single PHP source file (Car.php) which should not be ignored.
+```
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfvars
+*.tfvars.json
+.terraform.lock.hcl
+
+# Environment
+.env
+.env.local
+.env.
+
+# Logs and temp files
+*.log
+*.tmp
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Editor/IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+```
