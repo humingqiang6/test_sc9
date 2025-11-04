@@ -2,6 +2,7 @@
 # Compiled and build artifacts
 *.o
 *.obj
+*.mod
 *.exe
 *.dll
 *.so
@@ -9,25 +10,22 @@
 *.out
 
 # Dependencies
-vendor/
-*.mod
-*.sum
+*.f90~
+*.f90.o
+*.f90.mod
 
 # Logs and temp files
 *.log
 *.tmp
 *.swp
 
-# Environment
-.env
-.env.local
-*.env.*
-
 # Editors
 .vscode/
 .idea/
+*.swp
+*.swo
 
-# Go-specific
-*.test
-*.prof
+# System files
+.DS_Store
+Thumbs.db
 ```
