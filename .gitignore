@@ -1,34 +1,16 @@
 ```
 # Compiled and build artifacts
-*.pyc
-*.class
 *.o
 *.obj
-*.exe
-*.dll
-*.so
-*.a
 *.out
 
 # Dependencies
-node_modules/
-venv/
-.venv/
-__pycache__/
-dist/
-build/
-target/
-.gradle/
-.mypy_cache/
-.pytest_cache/
-.julia/
-zig*/
+vendor/
 
 # Logs and temp files
 *.log
 *.tmp
 *.swp
-*.swo
 
 # Environment
 .env
@@ -38,17 +20,32 @@ zig*/
 # Editors
 .vscode/
 .idea/
-*.swp
-*.swo
-
-# System files
-.DS_Store
-Thumbs.db
 
 # Coverage
 coverage/
 htmlcov/
 .coverage
+
+# Go-specific
+*.exe
+*.dll
+*.so
+*.a
+*.dylib
+*.dll
+*.exe
+*.out
+*.test
+*.prof
+go.mod
+go.sum
+!go.mod
+!go.sum
+
+# Distribution
+dist/
+build/
+target/
 
 # Compressed files
 *.zip
