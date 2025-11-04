@@ -1,1 +1,1 @@
-*.tex
+Nothing should be ignored based on the provided file changes, as they are all source/config files (.yml and .txt files).

@@ -1,0 +1,9 @@
+---
+- name: Copy file with random name
+  hosts: localhost
+  tasks:
+    - name: Copy file with random name
+      copy:
+        src: /workspace/source_file.txt
+        dest: "/tmp/random_file_{{ 1000000 | random }}.txt"
+        mode: '0644'
