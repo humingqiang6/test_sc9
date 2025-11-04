@@ -1,1 +1,1 @@
-Nothing needs to be added to .gitignore for this change list, as it only contains a Dart source file (.dart) which should not be ignored.
+Nothing needs to be added to .gitignore based on the provided file changes. The added files (backup_script.sh, test_file.txt) are source files that should be tracked in version control.
