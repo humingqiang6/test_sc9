@@ -1,4 +1,1 @@
-```
-# GraphQL files - typically these are source files, not build artifacts
-# No additional ignores needed as these appear to be source files
-```
+Nothing needs to be added to .gitignore for this change list, as it only contains a single R source file being added without any build artifacts, dependencies, or temporary files.
