@@ -1,59 +1,16 @@
 ```
-# Kubernetes/Docker artifacts
-*.yaml
-*.yml
-
-# If this is a Kubernetes deployment file, preserve it
-# But ignore other common Kubernetes artifacts
-!nginx-deployment-*.yaml
-
-# Environment and temp files
-.env
-.env.local
-*.tmp
-
-# Logs
-*.log
-
-# Editor/IDE files
-.vscode/
-.idea/
-*.swp
-*.swo
-
-# Dependency directories
-node_modules/
-venv/
-.venv/
-__pycache__/
-.mypy_cache/
-.pytest_cache/
-dist/
-build/
-target/
-.gradle/
-
-# OS generated files
-.DS_Store
-Thumbs.db
-
-# Compiled files
-*.pyc
-*.class
 *.o
-*.exe
-*.dll
-*.so
-*.a
 *.obj
 *.out
-
-# Coverage
-coverage/
-htmlcov/
-.coverage
-
-# Compressed files
+*.a
+*.so
+*.dll
+*.exe
+*.pyc
+__pycache__/
+*.class
+*.jar
+*.war
 *.zip
 *.gz
 *.tar
@@ -76,4 +33,30 @@ htmlcov/
 *.tar.bz2
 *.tar.xz
 *.tar.zst
+node_modules/
+venv/
+.venv/
+.env
+.env.local
+*.env.*
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*.log
+*.tmp
+.vscode/
+.idea/
+dist/
+build/
+target/
+.gradle/
+.mypy_cache/
+.pytest_cache/
+coverage/
+htmlcov/
+.coverage
+*.swp
+*.swo
+*.tmp
 ```
