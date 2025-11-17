@@ -1,1 +1,9 @@
-Nothing to output - the change list contains only a source file (.html) and no build artifacts, dependencies, or temp files that need to be ignored.
+```
+# Temporary shell scripts
+*_*.sh
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+```
