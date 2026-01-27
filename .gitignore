@@ -1,19 +1,21 @@
-```
 # Compiled and build artifacts
 *.pyc
 __pycache__/
 *.o
 *.obj
-dist/
-build/
+*.class
+*.exe
+*.dll
+*.so
+*.a
 *.out
 
 # Dependencies
 .venv/
 venv/
 node_modules/
-.julia/
-.zig/
+dist/
+build/
 target/
 .gradle/
 .mypy_cache/
@@ -24,12 +26,11 @@ target/
 *.tmp
 *.swp
 *.swo
-*.out
 
 # Environment
 .env
 .env.local
-.env.*
+*.env.*
 
 # Editors
 .vscode/
@@ -67,4 +68,3 @@ htmlcov/
 *.tar.bz2
 *.tar.xz
 *.tar.zst
-```
