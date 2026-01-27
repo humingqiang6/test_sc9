@@ -1,1 +1,1 @@
-Nothing to output - the added file 'hello.adb' is a source code file (.adb is an Ada source file) and no build artifacts, dependencies, or temporary files are present in the changes.
+Nothing should be ignored since only a Scala source file was added without any build artifacts, dependencies, or temporary files.
