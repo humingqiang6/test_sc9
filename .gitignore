@@ -1,9 +1,1 @@
-```
-# Temporary shell scripts
-*_*.sh
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-```
+Nothing needs to be added to .gitignore since the changes only include Python source files (.py) which are not build artifacts, dependencies, or temporary files.
