@@ -1,1 +1,5 @@
-Nothing to ignore - the change list contains only a source code file (.java) and no build artifacts, dependencies, or temporary files.
+```
+# Temp files
+*.tmp
+*.temp
+```
