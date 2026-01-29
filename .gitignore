@@ -1,1 +1,16 @@
-Nothing should be ignored based on the provided file changes. The added file `check_even.ml` is a source code file (.ml extension indicates OCaml source code) and should not be ignored. Since there are no build artifacts, dependencies, or temporary files in the changes, no additional ignore rules are needed.
+# Configuration management artifacts
+*.pp
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+
+# Environment
+.env
+.env.local
+.env.*
