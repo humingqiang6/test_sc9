@@ -1,4 +1,4 @@
 ```
-# Protocol buffers
-*.proto
+# Compiled and build artifacts
+*.v
 ```
