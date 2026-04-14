@@ -1,22 +1,15 @@
 ```
 # Compiled and build artifacts
-*.solc
-*.abi
-*.bin
-*.hex
-*.log
-*.tmp
-*.swp
+*.o
+*.obj
+*.out
 
 # Dependencies
-node_modules/
-venv/
-.venv/
-__pycache__/
-*.egg-info/
-build/
-dist/
-target/
+vendor/
+
+# Logs and temp files
+*.log
+*.tmp
 
 # Environment
 .env
@@ -26,15 +19,9 @@ target/
 # Editors
 .vscode/
 .idea/
-*.swp
-*.swo
 
-# OS
-.DS_Store
-Thumbs.db
-
-# Coverage
-coverage/
-htmlcov/
-.coverage
+# Build artifacts
+dist/
+build/
+target/
 ```
