@@ -1,5 +1,1 @@
-```
-# Thrift generated files
-*.thrift.gen-*
-gen-*/
-```
+Nothing should be ignored since only a single Nim source file (`template_nim_a2ef2069.nim`) was added, which is a regular source code file and not a build artifact, dependency, or temporary file.
