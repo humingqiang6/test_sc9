@@ -1,42 +1,8 @@
-```rust
-# Compiled and build artifacts
-*.o
-*.obj
-*.exe
-*.dll
-*.so
-*.a
-*.out
-
-# Dependencies
-target/
-Cargo.lock
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# Editors
-.vscode/
-.idea/
-
-# Environment
-.env
-.env.local
-*.env.*
-
-# Coverage
-coverage/
-htmlcov/
-.coverage
-
-# Rust-specific
-**/*.rs.bk
 ```
+# Kubernetes/OpenShift deployment files
+*.yaml
+*.yml
 
-Wait, let me reconsider this. The only file added is `ownership_demo.rs` which is a Rust source file. There are no build artifacts, dependency directories, or temporary files in the changes. Following rule #6, since only source files are present, the output should be empty.
-
-```rust
-
+# If the yaml file contains sensitive environment-specific configurations
+**/deploy*.yaml
 ```
