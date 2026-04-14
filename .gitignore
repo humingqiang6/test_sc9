@@ -1,1 +1,31 @@
-Nothing to output - the added file 'XtCWxERYi9.cpp' is a source code file (.cpp) and should not be ignored. There are no build artifacts, dependencies, or temporary files in the changes that require ignoring.
+```
+# Julia build artifacts and dependencies
+*.ji
+*.jl.c
+*.jl.o
+*.jl.so
+*.jl.dll
+*.jl.dylib
+lib/
+deps/
+build/
+dist/
+
+# Julia-specific cache and temp files
+.julia/
+.JuliaUserPrefs/
+
+# General temp files
+*.tmp
+*.temp
+*.swp
+*.swo
+
+# Logs
+*.log
+
+# Environment files
+.env
+.env.local
+*.env.*
+```
